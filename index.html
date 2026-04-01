@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh Sách Chi Tiết Cấp 1</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1e3a8a; 
+            --secondary-color: #d97706; 
+            --bg-color: #f4f4f9;
+            --text-main: #333333;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Header Styles */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e0e7ff;
+            padding-bottom: 15px;
+        }
+
+        .header h1 {
+            color: var(--primary-color);
+            font-size: 26px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .header .sub-header {
+            font-size: 16px;
+            color: #555;
+            font-style: italic;
+        }
+
+        /* Category Header Styles */
+        .category-block {
+            margin-bottom: 30px;
+        }
+
+        .category-header {
+            display: flex;
+            align-items: center;
+            background-color: #f1f5f9;
+            padding: 10px 15px;
+            border-radius: 8px 8px 0 0;
+            border-left: 5px solid var(--primary-color);
+            margin-bottom: 0;
+        }
+
+        .category-title {
+            color: var(--primary-color);
+            font-size: 18px;
+            font-weight: 700;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .category-title i {
+            color: var(--secondary-color);
+        }
+
+        /* Table Styles */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #ddd;
+            min-width: 800px; 
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f9fafb;
+            font-weight: 700;
+            color: #4b5563;
+            white-space: nowrap;
+        }
+
+        tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        .gender-nam { color: #2563eb; font-weight: 500;}
+        .gender-nu { color: #db2777; font-weight: 500;}
+        
+        .unit-longhuong { color: #0284c7; font-weight: 500; }
+        .unit-kimdinh { color: #b45309; font-weight: 500; }
+
+        /* Table Merging Helpers */
+        .merged-stt-cell {
+            vertical-align: middle;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1em;
+            background-color: white !important;
+            color: var(--primary-color);
+        }
+
+        .closing {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 15px;
+            border-top: 2px solid #e0e7ff;
+            font-style: italic;
+            color: #555;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 15px; }
+            .header h1 { font-size: 20px; }
+            th, td { padding: 8px; font-size: 14px; }
+            .category-title { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>DANH SÁCH VẬN ĐỘNG VIÊN CẤP 1 DỰ THI</h1>
+            <div class="sub-header">Trích xuất chi tiết từ kế hoạch thi đấu Giải Thể Thao Học Sinh TPHCM</div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2 class="category-title"><i class="fas fa-khanda"></i> 1. CĂN BẢN CÔNG PHÁP 27 ĐỘNG TÁC - CÁ NHÂN NAM</h2>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="5%">STT</th>
+                            <th width="35%">HỌ VÀ TÊN</th>
+                            <th width="15%">NĂM SINH</th>
+                            <th width="10%">GIỚI TÍNH</th>
+                            <th width="25%">ĐƠN VỊ</th>
+                            <th width="10%">SỐ THĂM</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>64</td><td>Nguyễn Huỳnh Quang Khải</td><td>10/05/2017</td><td><span class="gender-nam">Nam</span></td><td class="unit-longhuong">77748408-TH Long Hương</td><td></td></tr>
+                        <tr><td>65</td><td>Nguyễn Kiều Phú</td><td>21/12/2018</td><td><span class="gender-nam">Nam</span></td><td class="unit-longhuong">77748408-TH Long Hương</td><td></td></tr>
+                        <tr><td>68</td><td>Huỳnh Minh Triết</td><td>02/04/2018</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td></td></tr>
+                        <tr><td>69</td><td>Nguyễn Phúc Thiên Ân</td><td>10/05/2016</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2 class="category-title"><i class="fas fa-khanda"></i> 2. CĂN BẢN CÔNG PHÁP 27 ĐỘNG TÁC - CÁ NHÂN NỮ</h2>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="5%">STT</th>
+                            <th width="35%">HỌ VÀ TÊN</th>
+                            <th width="15%">NĂM SINH</th>
+                            <th width="10%">GIỚI TÍNH</th>
+                            <th width="25%">ĐƠN VỊ</th>
+                            <th width="10%">SỐ THĂM</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>66</td><td>Phan Phi Phụng</td><td>20/11/2017</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td></td></tr>
+                        <tr><td>67</td><td>Nguyễn Ánh Vy</td><td>10/03/2018</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2 class="category-title"><i class="fas fa-users"></i> 3. CĂN BẢN CÔNG PHÁP 27 ĐỘNG TÁC - ĐỒNG ĐỘI NAM</h2>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="10%">STT TEAM</th>
+                            <th width="35%">HỌ VÀ TÊN VĐV</th>
+                            <th width="15%">NĂM SINH</th>
+                            <th width="10%">GIỚI TÍNH</th>
+                            <th width="20%">ĐƠN VỊ</th>
+                            <th width="10%">SỐ THĂM</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="4" class="merged-stt-cell">23</td>
+                            <td>Lê Quang Minh</td><td>09/02/2015</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td rowspan="4"></td>
+                        </tr>
+                        <tr><td>Nguyễn Tuấn Đăng</td><td>21/01/2016</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Đoàn Gia Bảo</td><td>20/07/2015</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Bùi Nguyễn Hoàng Phúc</td><td>24/01/2018</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2 class="category-title"><i class="fas fa-users"></i> 4. CĂN BẢN CÔNG PHÁP 27 ĐỘNG TÁC - ĐỒNG ĐỘI NỮ</h2>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="10%">STT TEAM</th>
+                            <th width="35%">HỌ VÀ TÊN VĐV</th>
+                            <th width="15%">NĂM SINH</th>
+                            <th width="10%">GIỚI TÍNH</th>
+                            <th width="20%">ĐƠN VỊ</th>
+                            <th width="10%">SỐ THĂM</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="4" class="merged-stt-cell">20</td>
+                            <td>Nguyễn Ánh Vy</td><td>10/03/2018</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td rowspan="4"></td>
+                        </tr>
+                        <tr><td>Phan Phi Phụng</td><td>20/11/2017</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Hồ Cao Phương Thảo</td><td>22/10/2017</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Nguyễn Ngọc Bảo An</td><td>12/02/2015</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2 class="category-title"><i class="fas fa-users"></i> 5. CĂN BẢN CÔNG PHÁP 27 ĐỘNG TÁC - ĐỒNG ĐỘI NAM NỮ</h2>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="10%">STT TEAM</th>
+                            <th width="35%">HỌ VÀ TÊN VĐV</th>
+                            <th width="15%">NĂM SINH</th>
+                            <th width="10%">GIỚI TÍNH</th>
+                            <th width="20%">ĐƠN VỊ</th>
+                            <th width="10%">SỐ THĂM</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="4" class="merged-stt-cell">29</td>
+                            <td>Nguyễn Huỳnh Quang Khải</td><td>10/05/2017</td><td><span class="gender-nam">Nam</span></td><td class="unit-longhuong">77748408-TH Long Hương</td><td rowspan="4"></td>
+                        </tr>
+                        <tr><td>Nguyễn Kiều Phú</td><td>21/12/2018</td><td><span class="gender-nam">Nam</span></td><td class="unit-longhuong">77748408-TH Long Hương</td></tr>
+                        <tr><td>Nguyễn Ngọc Tuyết Nhi</td><td>08/08/2018</td><td><span class="gender-nu">Nữ</span></td><td class="unit-longhuong">77748408-TH Long Hương</td></tr>
+                        <tr><td>Lê Nguyễn Thiên Phúc</td><td>31/8/2016</td><td><span class="gender-nu">Nữ</span></td><td class="unit-longhuong">77748408-TH Long Hương</td></tr>
+                        
+                        <tr>
+                            <td rowspan="4" class="merged-stt-cell">33</td>
+                            <td>Hồ Cao Phương Thảo</td><td>22/10/2017</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td rowspan="4"></td>
+                        </tr>
+                        <tr><td>Nguyễn Ngọc Bảo An</td><td>12/02/2015</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Huỳnh Minh Triết</td><td>02/04/2018</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Nguyễn Phúc Thiên Ân</td><td>10/05/2016</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2 class="category-title"><i class="fas fa-users-viewfinder"></i> 8. CĂN BẢN CÔNG PHÁP 27 ĐỘNG TÁC - TẬP THỂ NAM NỮ</h2>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="10%">STT TEAM</th>
+                            <th width="35%">HỌ VÀ TÊN VĐV</th>
+                            <th width="15%">NĂM SINH</th>
+                            <th width="10%">GIỚI TÍNH</th>
+                            <th width="20%">ĐƠN VỊ</th>
+                            <th width="10%">SỐ THĂM</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="6" class="merged-stt-cell">15</td>
+                            <td>Huỳnh Minh Triết</td><td>02/04/2018</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td rowspan="6"></td>
+                        </tr>
+                        <tr><td>Nguyễn Phúc Thiên Ân</td><td>10/05/2016</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Nguyễn Ánh Vy</td><td>10/03/2018</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Phan Phi Phụng</td><td>20/11/2017</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Nguyễn Ngọc Bảo An</td><td>12/02/2015</td><td><span class="gender-nu">Nữ</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Lê Quang Minh</td><td>09/02/2015</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2 class="category-title"><i class="fas fa-hand-fist"></i> 10. THẦN ĐỒNG QUYỀN - CÁ NHÂN NAM</h2>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="5%">STT</th>
+                            <th width="35%">HỌ VÀ TÊN</th>
+                            <th width="15%">NĂM SINH</th>
+                            <th width="10%">GIỚI TÍNH</th>
+                            <th width="25%">ĐƠN VỊ</th>
+                            <th width="10%">SỐ THĂM</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>29</td><td>Trương Nguyễn Quốc Sang</td><td>07/02/2017</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td></td></tr>
+                        <tr><td>30</td><td>Đoàn Gia Bảo</td><td>20/07/2015</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td></td></tr>
+                        <tr><td>31</td><td>Bùi Nguyễn Hoàng Phúc</td><td>24/01/2018</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2 class="category-title"><i class="fas fa-users"></i> 12. THẦN ĐỒNG QUYỀN - ĐỒNG ĐỘI NAM</h2>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="10%">STT TEAM</th>
+                            <th width="35%">HỌ VÀ TÊN VĐV</th>
+                            <th width="15%">NĂM SINH</th>
+                            <th width="10%">GIỚI TÍNH</th>
+                            <th width="20%">ĐƠN VỊ</th>
+                            <th width="10%">SỐ THĂM</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="4" class="merged-stt-cell">6</td>
+                            <td>Trương Nguyễn Quốc Sang</td><td>07/02/2017</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td><td rowspan="4"></td>
+                        </tr>
+                        <tr><td>Đoàn Gia Bảo</td><td>20/07/2015</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Bùi Nguyễn Hoàng Phúc</td><td>24/01/2018</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                        <tr><td>Nguyễn Tuấn Đăng</td><td>21/01/2016</td><td><span class="gender-nam">Nam</span></td><td class="unit-kimdinh">77748413-TH Kim Dinh</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="closing">
+           CẤP TIỂU HỌC
+        </div>
+    </div>
+
+</body>
+</html>
